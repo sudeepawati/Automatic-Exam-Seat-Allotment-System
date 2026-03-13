@@ -1,0 +1,94 @@
+{% extends 'main/base.html' %}
+{% block title %}Student Dashboard{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+
+      <!-- Welcome Card -->
+      <div class="card mb-4">
+        <div class="card-header bg-primary text-white d-flex align-items-center justify-content-between">
+          <h5 class="mb-0"><i class="bi bi-person-circle me-2"></i>Student Dashboard</h5>
+          <a href="{% url 'logout' %}" class="btn btn-outline-light btn-sm">
+            <i class="bi bi-box-arrow-right me-1"></i>Logout
+          </a>
+        </div>
+        <div class="card-body p-4">
+          <div class="row">
+            <div class="col-sm-6">
+              <p class="mb-1"><span class="text-muted small">Name</span></p>
+              <p class="fw-bold fs-5">{{ student.name }}</p>
+            </div>
+            <div class="col-sm-3">
+              <p class="mb-1"><span class="text-muted small">Roll Number</span></p>
+              <p class="fw-bold fs-5">{{ student.roll_number }}</p>
+            </div>
+            <div class="col-sm-3">
+              <p class="mb-1"><span class="text-muted small">Department</span></p>
+              <p class="fw-bold fs-5">
+                <span class="badge bg-primary">{{ student.department }}</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Allotment Card -->
+      <div class="card">
+        <div class="card-header bg-white">
+          <h6 class="mb-0 fw-bold"><i class="bi bi-geo-alt me-2 text-primary"></i>View Allotted Seat and Room</h6>
+        </div>
+        <div class="card-body p-4">
+          {% if allotment %}
+            <div class="allotment-box">
+              <div class="row g-3">
+                <div class="col-sm-4 text-center">
+                  <i class="bi bi-building display-5 text-success"></i>
+                  <p class="mb-1 text-muted small mt-2">Room Number</p>
+                  <p class="fw-bold fs-4 mb-0">{{ room.name }}</p>
+                </div>
+                <div class="col-sm-4 text-center">
+                  <i class="bi bi-123 display-5 text-success"></i>
+                  <p class="mb-1 text-muted small mt-2">Seat Number</p>
+                  <p class="fw-bold fs-4 mb-0">{{ allotment.seat_number }}</p>
+                </div>
+                <div class="col-sm-4 text-center">
+                  <i class="bi bi-person-badge display-5 text-success"></i>
+                  <p class="mb-1 text-muted small mt-2">Invigilator</p>
+                  <p class="fw-bold fs-6 mb-0">{{ room.teacher.name }}</p>
+                </div>
+              </div>
+              {% if room.subject %}
+              <hr class="my-3"/>
+              <div class="row g-2 text-center">
+                <div class="col-sm-4">
+                  <p class="mb-0 text-muted small">Subject</p>
+                  <p class="fw-semibold mb-0">{{ room.subject.name }}</p>
+                </div>
+                <div class="col-sm-4">
+                  <p class="mb-0 text-muted small">Date</p>
+                  <p class="fw-semibold mb-0">{{ room.subject.exam_date|default:"TBD" }}</p>
+                </div>
+                <div class="col-sm-4">
+                  <p class="mb-0 text-muted small">Time</p>
+                  <p class="fw-semibold mb-0">{{ room.subject.exam_time|default:"TBD" }}</p>
+                </div>
+              </div>
+              {% endif %}
+            </div>
+          {% else %}
+            <div class="not-allotted-box">
+              <p class="mb-0">
+                <i class="bi bi-hourglass-split me-2 text-warning"></i>
+                <strong>Seat not yet allotted.</strong> Please check back after the admin performs the seat allotment.
+              </p>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

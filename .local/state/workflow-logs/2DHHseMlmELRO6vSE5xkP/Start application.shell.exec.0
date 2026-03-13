@@ -1,0 +1,30 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K2:41:01 PM [express] serving on port 5000
+2:41:07 PM [express] GET /api/auth/me 200 in 2ms
+2:41:18 PM [express] GET /api/auth/me 200 in 1ms
+2:46:21 PM [express] POST /api/auth/register-student 201 in 58ms :: {"id":2,"role":"student","username":"1","name":"arun","password":"arun@123"}
+2:46:21 PM [express] GET /api/student/allotment 200 in 3ms
+2:46:30 PM [express] POST /api/auth/logout 200 in 2ms
+2:46:30 PM [express] GET /api/auth/me 304 in 1ms
+2:46:48 PM [express] POST /api/auth/login 200 in 12ms :: {"id":1,"role":"admin","username":"admin","name":"System Administrator","password":"adminpassword"}
+2:46:48 PM [express] GET /api/admin/students 200 in 2ms :: [{"id":2,"role":"student","username":"1","name":"arun","password":"arun@123"}]
+2:46:48 PM [express] GET /api/admin/teachers 200 in 2ms :: []
+2:47:21 PM [express] POST /api/admin/teachers 201 in 170ms :: {"id":3,"role":"teacher","username":"2","name":"pavitra","password":"arun@123"}
+2:47:22 PM [express] GET /api/admin/teachers 200 in 3ms :: [{"id":3,"role":"teacher","username":"2","name":"pavitra","password":"arun@123"}]
+2:47:27 PM [express] POST /api/admin/allot 200 in 13ms :: {"message":"Allocation successful","roomsCreated":1,"studentsAllotted":1}
+2:47:30 PM [express] POST /api/auth/logout 200 in 0ms
+2:47:30 PM [express] GET /api/auth/me 304 in 1ms
+2:47:39 PM [express] POST /api/auth/login 200 in 11ms :: {"id":3,"role":"teacher","username":"2","name":"pavitra","password":"arun@123"}
+2:47:39 PM [express] GET /api/teacher/room 200 in 4ms :: {"room":{"id":1,"name":"Room 1","teacherId":3},"students":[{"student":{"id":2,"role":"student","username":"1","name":"arun","password":"arun@123"},"seatNumber":1}]}
+2:47:45 PM [express] POST /api/auth/logout 200 in 1ms
+2:47:45 PM [express] GET /api/auth/me 304 in 1ms
+2:47:52 PM [express] POST /api/auth/login 200 in 12ms :: {"id":2,"role":"student","username":"1","name":"arun","password":"arun@123"}
+2:47:52 PM [express] GET /api/student/allotment 200 in 3ms :: {"room":{"id":1,"name":"Room 1","teacherId":3},"allotment":{"id":1,"studentId":2,"roomId":1,"seatNumber":1}}
+2:48:02 PM [express] GET /api/auth/me 200 in 2ms :: {"id":2,"role":"student","username":"1","name":"arun","password":"arun@123"}
+2:48:02 PM [express] GET /api/student/allotment 304 in 3ms :: {"room":{"id":1,"name":"Room 1","teacherId":3},"allotment":{"id":1,"studentId":2,"roomId":1,"seatNumber":1}}
+2:48:05 PM [express] POST /api/auth/logout 200 in 1ms
+2:48:05 PM [express] GET /api/auth/me 200 in 0ms
+2:52:48 PM [express] GET /api/auth/me 304 in 1ms

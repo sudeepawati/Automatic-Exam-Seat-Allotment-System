@@ -1,0 +1,125 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 12, 2026 - 02:26:32
+Django version 5.2.12, using settings 'exam_project.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[12/Mar/2026 02:26:35] [m"GET / HTTP/1.1" 200 7511[0m
+[12/Mar/2026 02:26:38] [m"GET / HTTP/1.1" 200 7511[0m
+Not Found: /favicon.ico
+[12/Mar/2026 02:26:38] [33m"GET /favicon.ico HTTP/1.1" 404 7219[0m
+[12/Mar/2026 02:27:49] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:33:37] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+[12/Mar/2026 02:33:44] [m"POST /admin-portal/login/ HTTP/1.1" 200 4969[0m
+[12/Mar/2026 02:33:55] [m"POST /admin-portal/login/ HTTP/1.1" 200 4969[0m
+[12/Mar/2026 02:34:09] [32m"POST /admin-portal/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:34:09] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:34:20] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 6979[0m
+[12/Mar/2026 02:34:27] [m"GET / HTTP/1.1" 200 7707[0m
+[12/Mar/2026 02:34:30] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:34:30] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:34:33] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:34:51] [32m"POST /register/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:34:51] [m"GET /student/dashboard/ HTTP/1.1" 200 5594[0m
+[12/Mar/2026 02:35:01] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:35:01] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:35:04] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:35:21] [32m"POST /register/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:35:21] [m"GET /student/dashboard/ HTTP/1.1" 200 5593[0m
+[12/Mar/2026 02:35:25] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:35:25] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:35:27] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:35:52] [32m"POST /register/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:35:53] [m"GET /student/dashboard/ HTTP/1.1" 200 5593[0m
+[12/Mar/2026 02:35:55] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:35:56] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:36:01] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:36:19] [32m"POST /register/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:36:19] [m"GET /student/dashboard/ HTTP/1.1" 200 5599[0m
+[12/Mar/2026 02:36:22] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:36:23] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:36:25] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:36:49] [32m"POST /register/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:36:50] [m"GET /student/dashboard/ HTTP/1.1" 200 5597[0m
+[12/Mar/2026 02:36:52] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:36:53] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:37:00] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+[12/Mar/2026 02:37:16] [32m"POST /admin-portal/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:37:16] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:37:23] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 7420[0m
+[12/Mar/2026 02:37:49] [32m"POST /admin-portal/department/CSE/add-subject/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:37:49] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 11326[0m
+[12/Mar/2026 02:38:05] [32m"POST /admin-portal/department/CSE/add-subject/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:38:06] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 14689[0m
+[12/Mar/2026 02:38:10] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:38:13] [m"GET /admin-portal/department/EC/ HTTP/1.1" 200 7408[0m
+[12/Mar/2026 02:38:24] [32m"POST /admin-portal/department/EC/add-subject/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:38:25] [m"GET /admin-portal/department/EC/ HTTP/1.1" 200 11292[0m
+[12/Mar/2026 02:38:56] [32m"POST /admin-portal/subject/3/schedule/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:38:57] [m"GET /admin-portal/department/EC/ HTTP/1.1" 200 11346[0m
+[12/Mar/2026 02:39:04] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:39:07] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 14428[0m
+[12/Mar/2026 02:39:48] [32m"POST /admin-portal/subject/1/schedule/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:39:48] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 14743[0m
+[12/Mar/2026 02:39:50] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:39:54] [32m"POST /admin-portal/allot-seats/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:39:55] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13332[0m
+[12/Mar/2026 02:40:00] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:40:00] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:40:03] [m"GET /student/login/ HTTP/1.1" 200 4637[0m
+[12/Mar/2026 02:40:10] [32m"POST /student/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:40:10] [m"GET /student/dashboard/ HTTP/1.1" 200 5343[0m
+[12/Mar/2026 02:40:17] [m"GET / HTTP/1.1" 200 7698[0m
+[12/Mar/2026 02:40:20] [m"GET /student/login/ HTTP/1.1" 200 4824[0m
+[12/Mar/2026 02:40:33] [32m"POST /student/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:40:33] [m"GET /student/dashboard/ HTTP/1.1" 200 5343[0m
+[12/Mar/2026 02:40:44] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:40:44] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:40:48] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+[12/Mar/2026 02:41:02] [32m"POST /admin-portal/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:41:02] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:41:07] [m"GET /admin-portal/department/CSE/ HTTP/1.1" 200 14457[0m
+[12/Mar/2026 02:41:16] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:41:21] [32m"POST /admin-portal/allot-seats/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:41:21] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13332[0m
+[12/Mar/2026 02:41:24] [m"GET /admin-portal/department/EC/ HTTP/1.1" 200 11065[0m
+[12/Mar/2026 02:41:30] [m"GET / HTTP/1.1" 200 7707[0m
+[12/Mar/2026 02:41:32] [m"GET /student/login/ HTTP/1.1" 200 4833[0m
+[12/Mar/2026 02:41:36] [m"POST /student/login/ HTTP/1.1" 200 5072[0m
+[12/Mar/2026 02:41:42] [32m"POST /student/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:41:42] [m"GET /student/dashboard/ HTTP/1.1" 200 5343[0m
+[12/Mar/2026 02:42:26] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:42:26] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:42:29] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+[12/Mar/2026 02:42:40] [32m"POST /admin-portal/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:42:40] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 13019[0m
+[12/Mar/2026 02:43:11] [32m"POST /admin-portal/add-teacher/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:43:11] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 14278[0m
+[12/Mar/2026 02:43:32] [32m"POST /admin-portal/add-teacher/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:43:32] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 15011[0m
+[12/Mar/2026 02:43:36] [32m"POST /admin-portal/allot-seats/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:43:36] [m"GET /admin-portal/dashboard/ HTTP/1.1" 200 15024[0m
+[12/Mar/2026 02:43:47] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:43:47] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:43:49] [m"GET /register/ HTTP/1.1" 200 5803[0m
+[12/Mar/2026 02:43:54] [m"GET /student/login/ HTTP/1.1" 200 4637[0m
+[12/Mar/2026 02:44:02] [m"POST /student/login/ HTTP/1.1" 200 4876[0m
+[12/Mar/2026 02:44:09] [32m"POST /student/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:10] [m"GET /student/dashboard/ HTTP/1.1" 200 5999[0m
+[12/Mar/2026 02:44:16] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:16] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:44:18] [m"GET /teacher/login/ HTTP/1.1" 200 4662[0m
+[12/Mar/2026 02:44:30] [32m"POST /teacher/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:30] [m"GET /teacher/dashboard/ HTTP/1.1" 200 7001[0m
+[12/Mar/2026 02:44:35] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:35] [m"GET / HTTP/1.1" 200 7748[0m
+[12/Mar/2026 02:44:37] [m"GET /teacher/login/ HTTP/1.1" 200 4662[0m
+[12/Mar/2026 02:44:46] [32m"POST /teacher/login/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:46] [m"GET /teacher/dashboard/ HTTP/1.1" 200 4735[0m
+[12/Mar/2026 02:44:49] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[12/Mar/2026 02:44:49] [m"GET / HTTP/1.1" 200 7748[0m

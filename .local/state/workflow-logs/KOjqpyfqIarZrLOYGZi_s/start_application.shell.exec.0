@@ -1,0 +1,37 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 12, 2026 - 02:22:44
+Django version 5.2.12, using settings 'exam_project.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[12/Mar/2026 02:22:45] [m"GET / HTTP/1.1" 200 7511[0m
+[12/Mar/2026 02:24:04] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+Forbidden (Origin checking failed - https://28d887fb-9087-4d2b-a977-b7d4d2affa2e-00-12n8xokxn085s.spock.replit.dev does not match any trusted origins.): /admin-portal/login/
+[12/Mar/2026 02:24:12] [31;1m"POST /admin-portal/login/ HTTP/1.1" 403 2611[0m
+[12/Mar/2026 02:24:21] [m"GET / HTTP/1.1" 200 7511[0m
+[12/Mar/2026 02:24:24] [m"GET /admin-portal/login/ HTTP/1.1" 200 4719[0m
+Forbidden (Origin checking failed - https://28d887fb-9087-4d2b-a977-b7d4d2affa2e-00-12n8xokxn085s.spock.replit.dev does not match any trusted origins.): /admin-portal/login/
+[12/Mar/2026 02:24:33] [31;1m"POST /admin-portal/login/ HTTP/1.1" 403 2611[0m
+[12/Mar/2026 02:24:43] [m"GET / HTTP/1.1" 200 7511[0m
+[12/Mar/2026 02:24:45] [m"GET /student/login/ HTTP/1.1" 200 4637[0m
+[12/Mar/2026 02:24:50] [m"GET / HTTP/1.1" 200 7511[0m
+[12/Mar/2026 02:24:53] [m"GET /register/ HTTP/1.1" 200 5803[0m
+Forbidden (Origin checking failed - https://28d887fb-9087-4d2b-a977-b7d4d2affa2e-00-12n8xokxn085s.spock.replit.dev does not match any trusted origins.): /register/
+[12/Mar/2026 02:25:35] [31;1m"POST /register/ HTTP/1.1" 403 2611[0m
+/home/runner/workspace/exam_project/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 12, 2026 - 02:26:29
+Django version 5.2.12, using settings 'exam_project.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
